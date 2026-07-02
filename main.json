@@ -1,0 +1,8 @@
+{
+  "display_name": "🔍 Умный поиск (Скрытый)",
+  "name": "smart-search",
+  "version": "1.2.0",
+  "author": "TTrauma51",
+  "description": "Поиск в интернете с автоматическим скрытым внедрением фактов в промпт ИИ",
+  "js": "main.js"
+}
